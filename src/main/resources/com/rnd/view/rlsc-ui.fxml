@@ -11,7 +11,7 @@
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.VBox?>
 
-<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="315.0" prefWidth="480.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.rnd.controller.RlscController">
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="315.0" prefWidth="480.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.rnd.controller.RlscController">
     <VBox prefHeight="244.0" prefWidth="470.0" spacing="10.0" AnchorPane.bottomAnchor="15.0" AnchorPane.leftAnchor="15.0" AnchorPane.rightAnchor="15.0" AnchorPane.topAnchor="15.0">
         <HBox alignment="CENTER_LEFT" prefHeight="23.0" prefWidth="460.0" spacing="10.0">
             <padding>
