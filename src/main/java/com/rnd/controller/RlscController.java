@@ -111,12 +111,14 @@ public class RlscController {
 
         Path iconPath = textIconPath.getText().isBlank() ? null : Path.of(textIconPath.getText());
 
+        //Temporario, editar depois!
         return new Shortcut(
                 textName.getText().strip(),
                 Path.of(textExecutablePath.getText().strip()),
                 iconPath,
                 comboCategory.getValue(),
-                textFlags.getText()
+                textFlags.getText(),
+                null
         );
     }
 }
